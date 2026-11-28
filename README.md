@@ -56,6 +56,11 @@ Concept author: **Dwane Kimbrough** (GitHub: [dwfirst](https://github.com/dwfirs
 
 Origin and contribution history: see [`concepts/001-mobile-server-book/AUTHORS.md`](concepts/001-mobile-server-book/AUTHORS.md).
 
-## License
+## License & Dual Licensing
 
-Text — [CC BY 4.0](LICENSE). Images — CC BY 4.0 unless stated otherwise.
+Copyright © 2026 **Dwane Kimbrough** (dwfirst).
+
+This work is licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**. See [LICENSE](LICENSE) for full terms.
+
+* **Non-Commercial Use:** Free to read, fork, study, and build non-commercial prototypes with mandatory attribution to the author (Dwane Kimbrough / dwfirst).
+* **Commercial Use:** Commercial deployment, integration, or derivative commercial products require a separate commercial license agreement. Contact the author via GitHub (https://github.com).
